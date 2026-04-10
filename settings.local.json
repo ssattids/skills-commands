@@ -1,9 +1,0 @@
-{
-  "includeCoAuthoredBy": false,
-  "permissions": {
-    "allow": [
-      "Read(//Users/salarsatti/.claude/**)",
-      "Read(//Users/salarsatti/.claude/commands/**)"
-    ]
-  }
-}
